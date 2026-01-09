@@ -2,7 +2,7 @@ function Sidebar() {
   return (
     
     <div className="sidebar">
-    <h3>This is a Sidebar</h3>
+    <h3>Sidebar Section</h3>
       <ul>
         <li>Home</li>
         <li>Profile</li>

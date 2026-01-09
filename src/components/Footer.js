@@ -2,7 +2,7 @@
 function Footer () {
     return (
         <div className="header-footer">
-             © This is a Footer
+             © Zeta-V Technology Solutions
         </div>
     );
 }

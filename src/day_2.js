@@ -8,10 +8,10 @@ function Day2() {
     return (
         <div className = "content">
         <h2>Displaying Dynamic Data</h2>
-        <p>My name is {name}</p>
-        <p>My age is {age}</p>
-        <p>I completed my graduation in {edu}</p>
-        <p>I work at {company}</p>
+        <p>My name is {name}.</p>
+        <p>My age is {age}.</p>
+        <p>I completed my graduation in {edu}.</p>
+        <p>I work at {company}.</p>
         </div>
     );
 

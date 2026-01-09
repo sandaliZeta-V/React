@@ -20,7 +20,6 @@ body {
   font-weight: bold;
 }
 
-
 .main-layout {
   display: flex;
   flex: 1;   /* stretches from header to footer */
@@ -37,6 +36,8 @@ body {
 .content {
   flex: 1;
   color: darkmagenta;
-  text-align: center;
+  text-align:left;
   padding: 90px;
 }
+
+
