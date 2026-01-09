@@ -5,6 +5,7 @@ import Header from './components/Header';
 import Footer from './components/Footer';
 import Sidebar from './components/Sidebar';
 import UserCard from './components/UserCard';
+import UserList from './components/UserList';
 
 function App() {
   return (
@@ -15,6 +16,7 @@ function App() {
         <Sidebar />
         <Day2 />
         <UserCard name = "Maya" age = {24} city = "Pune" />
+        <UserList />
         </div>
 
       <Footer />
